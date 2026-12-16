@@ -39,7 +39,7 @@ export function Comments({ comments }: { comments: any[] }) {
       <Stack gap='sm'>
         {visibleComments.map((comment) => (
           <div
-            onDoubleClick={() => {
+            onClick={() => {
               setIsCollapsed((prev) => !prev);
             }}
           >
