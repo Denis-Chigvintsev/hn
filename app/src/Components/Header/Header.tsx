@@ -79,7 +79,7 @@ export default function Header() {
           size='sm'
           aria-label='Toggle navigation'
           style={{
-            display: currentNews ? 'flex' : 'none',
+            display: currentNews ? 'inline-block' : 'none',
           }}
         />
       </Flex>
