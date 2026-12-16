@@ -65,7 +65,13 @@ export default function Header() {
           <Logo />
         </Link>
 
-        <div style={{ display: 'flex' }}>
+        <div
+          style={{
+            display: 'flex',
+            flexDirection: 'row',
+            justifyContent: 'center',
+          }}
+        >
           <Group gap={5} visibleFrom='xs'>
             {items}
           </Group>
@@ -79,7 +85,7 @@ export default function Header() {
           size='sm'
           aria-label='Toggle navigation'
           style={{
-            display: currentNews ? 'inline-block' : 'none',
+            display: currentNews ? 'flex' : 'none',
           }}
         />
       </Flex>
