@@ -60,18 +60,13 @@ export default function Header() {
         className={classes.inner}
         ml={'lg'}
         mr={'lg'}
+        align={'center'}
       >
         <Link to='/' style={{ textDecoration: 'none', color: 'inherit' }}>
           <Logo />
         </Link>
 
-        <div
-          style={{
-            display: 'flex',
-            flexDirection: 'row',
-            justifyContent: 'center',
-          }}
-        >
+        <div style={{ display: 'flex' }}>
           <Group gap={5} visibleFrom='xs'>
             {items}
           </Group>
@@ -85,7 +80,7 @@ export default function Header() {
           size='sm'
           aria-label='Toggle navigation'
           style={{
-            display: currentNews ? 'flex' : 'none',
+            display: currentNews ? 'inline-block' : 'none',
           }}
         />
       </Flex>
