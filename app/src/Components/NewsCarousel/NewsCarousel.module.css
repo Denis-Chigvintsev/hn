@@ -1,0 +1,46 @@
+* {
+  text-decoration: none;
+}
+
+.card {
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  background-size: cover;
+  background-position: center;
+  border: grey;
+  border-radius: 10px;
+  will-change: transform;
+}
+
+.title {
+  font-weight: 900;
+  color: var(--mantine-color-black);
+  line-height: 1.2;
+  font-size: 32px;
+  margin-top: var(--mantine-spacing-xs);
+  cursor: default;
+}
+
+.author {
+  color: var(--mantine-color-black);
+  opacity: 1;
+  font-weight: 700;
+  cursor: default;
+}
+
+.rating {
+  color: var(--mantine-color-black);
+  opacity: 1;
+  font-weight: 900;
+  cursor: default;
+}
+
+.date {
+  color: var(--mantine-color-black);
+  opacity: 1;
+  font-weight: 900;
+  cursor: default;
+}

@@ -1,0 +1,44 @@
+version: '3.3'
+
+services:
+  frontend:
+    container_name: convert_frontend
+    build: ./app
+
+    restart: always
+
+    depends_on:
+      - backend
+    networks:
+      - hn-net
+
+  backend:
+    container_name: convert_backend
+    build: ./backend
+
+    restart: always
+
+    networks:
+      - hn-net
+
+  nginx:
+    container_name: convert-nginx
+    image: nginx:1.29.7
+    restart: always
+    ports:
+      - 80:80
+      - 443:443
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/conf.d/nginx.conf
+      - ./nginx/certificate.crt:/etc/pki/nginx/certificate.crt
+      - ./nginx/certificate.key:/etc/pki/nginx/private/certificate.crt
+
+    depends_on:
+      - frontend
+      - backend
+    networks:
+      - hn-net
+
+networks:
+  hn-net:
+    driver: bridge
