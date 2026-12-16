@@ -6,7 +6,7 @@ import { Footer } from './Components/Footer/Footer';
 
 function App() {
   return (
-    <Flex direction='column' justify='space-between' h='100vh'>
+    <Flex direction='column' justify='space-between' h='100dvh'>
       <BrowserRouter>
         <Header />
         <Main />
