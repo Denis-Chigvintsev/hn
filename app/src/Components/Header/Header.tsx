@@ -78,6 +78,9 @@ export default function Header() {
           hiddenFrom='xs'
           size='sm'
           aria-label='Toggle navigation'
+          style={{
+            display: currentNews ? 'flex' : 'none',
+          }}
         />
       </Flex>
 
